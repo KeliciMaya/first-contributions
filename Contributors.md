@@ -893,8 +893,8 @@ piyush[Tanvi](https://github.com/tanvisingh20073004-star)
 - [Dheekshika S](https://github.com/Dheekshi-07)
 - [ider](https://github.com/ider-zh) "This is a awesome project"
 - [Mayank](https://github.com/marskingdom9)
-- [Talha Ahmad](https://github.com/Professorlegit-66) "Software engineering student making my second open-source commit!"
--[Akalp Mishra](https://github.com/akalp-mishra) "Making my first ever open source contribution, this repository is great!"
+- [Talha Ahmad](https://github.com/Professorlegit-66) "Software engineering student making my second open-source commit!"m
+-[Akalp Mishra](https://github.com/akalp-mishrma) "Making my first ever open source contribution, this repository is great!"
 - [Joe Ziadeh](https://github.com/joeshipssw) "1st contribution from me to an opensource project !"
 - [Fenthy Thula](https://github.com/afr0d8ta)
 - [@shlokgit-04](https://github.com/shlokgit-04)
@@ -9180,3 +9180,4 @@ Safura Nishat | [GitHub](https://github.com/safuranishat) | 🎉 "My first step 
 - Hi All, Kanika here! let's connect : https://www.linkedin.com/in/kanika-jain-a52ab0202/
 -S.Bharath Ram this is my first open source contribution (https://github.com/BR2005/)
 - Payal Pal - Curious, that's why I'm collecting skills
+- [Maya](https://github.com/KeliciMaya)
